@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rebeca Store - TopUp Free Fire</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white font-sans">
+
+  <div class="max-w-xl mx-auto mt-10 p-6 bg-gray-900 rounded-xl shadow-lg">
+    <h1 class="text-3xl font-bold text-center text-green-400 mb-6">Rebeca Store</h1>
+    <p class="text-center mb-4 text-sm text-gray-400">TopUp Free Fire • Pembayaran DANA & QRIS</p>
+
+    <!-- Step 1: User ID -->
+    <div class="mb-5">
+      <label class="block font-semibold mb-1 text-green-300">Masukkan ID Free Fire</label>
+      <input type="text" id="userId" placeholder="Contoh: 123456789" class="w-full border border-gray-600 bg-gray-800 px-4 py-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-400 text-white">
+    </div>
+
+    <!-- Step 2: Paket Diamond -->
+    <div class="mb-5">
+      <label class="block font-semibold mb-1 text-green-300">Pilih Paket Diamond</label>
+      <div class="grid grid-cols-2 gap-3">
+        <button class="package border border-gray-600 p-2 rounded hover:bg-green-700" data-diamond="70" data-price="10000">70 DM - Rp 10K</button>
+        <button class="package border border-gray-600 p-2 rounded hover:bg-green-700" data-diamond="140" data-price="19000">140 DM - Rp 19K</button>
+        <button class="package border border-gray-600 p-2 rounded hover:bg-green-700" data-diamond="355" data-price="49000">355 DM - Rp 49K</button>
+        <button class="package border border-gray-600 p-2 rounded hover:bg-green-700" data-diamond="720" data-price="95000">720 DM - Rp 95K</button>
+      </div>
+    </div>
+
+    <!-- Step 3: Pembayaran -->
+    <div class="mb-5">
+      <label class="block font-semibold mb-1 text-green-300">Pilih Metode Pembayaran</label>
+      <select id="paymentMethod" class="w-full border border-gray-600 bg-gray-800 px-4 py-2 rounded-md text-white">
+        <option value="dana">DANA</option>
+        <option value="qris">QRIS</option>
+      </select>
+    </div>
+
+    <!-- Harga -->
+    <div id="priceDisplay" class="text-center font-bold text-lg my-4 text-green-300"></div>
+
+    <!-- Tombol -->
+    <button onclick="checkout()" class="w-full bg-green-600 text-white py-3 rounded-md hover:bg-green-700">Bayar Sekarang</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
